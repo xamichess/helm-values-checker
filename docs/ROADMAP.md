@@ -29,7 +29,7 @@ Helm plugin (Go) που ελέγχει values files απέναντι στα defa
 ## Εκκρεμότητες Claude
 
 - [ ] Δεν βρέθηκαν TODO/FIXME ή ανοιχτά plans στο repo· ορίστε backlog όταν προκύψει.
-- [ ] (εκτίμηση) Έλεγχος ότι υπάρχουν tests για τις πρόσφατες διορθώσεις false-positive (subchart/sequence keys).
+- [x] (εκτίμηση) Έλεγχος ότι υπάρχουν tests για τις πρόσφατες διορθώσεις false-positive (subchart/sequence keys). (2026-10-24, commit 451548b: `typematch_test.go`, `unknown_test.go`)
 
 ## Ιδέες / μελλοντικά
 
@@ -40,3 +40,4 @@ Helm plugin (Go) που ελέγχει values files απέναντι στα defa
 - 2026-02-20: Initial release, security hardening, v0.3.x–0.4.0 (Helm 4 format)
 - 2026-03-31: v0.5.0 (false positives, nested keys → warnings), v0.5.1 (plugin update fix)
 - 2026-10-24: ROADMAP δημιουργήθηκε από ανασκόπηση repo/memory
+- 2026-10-24: tidy — ticked έλεγχο tests false-positive (υπάρχουν από 451548b)· δεν βρέθηκε νέα deferred δουλειά σε docs/README/source
