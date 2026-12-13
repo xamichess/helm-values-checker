@@ -5,9 +5,9 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/chrishham/helm-values-checker/internal/chart"
-	"github.com/chrishham/helm-values-checker/internal/output"
-	"github.com/chrishham/helm-values-checker/internal/validator"
+	"github.com/xamichess/helm-values-checker/internal/chart"
+	"github.com/xamichess/helm-values-checker/internal/output"
+	"github.com/xamichess/helm-values-checker/internal/validator"
 	"github.com/spf13/cobra"
 )
 

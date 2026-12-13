@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/chrishham/helm-values-checker/internal/model"
+	"github.com/xamichess/helm-values-checker/internal/model"
 	"github.com/xeipuuv/gojsonschema"
 	"gopkg.in/yaml.v3"
 )

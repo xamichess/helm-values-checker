@@ -1,7 +1,7 @@
 package output
 
 import (
-	"github.com/chrishham/helm-values-checker/internal/model"
+	"github.com/xamichess/helm-values-checker/internal/model"
 )
 
 // JSONOutput is the structured JSON output format.

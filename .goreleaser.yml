@@ -17,9 +17,9 @@ builds:
       - arm64
     ldflags:
       - -s -w
-      - -X github.com/chrishham/helm-values-checker/cmd.version={{.Version}}
-      - -X github.com/chrishham/helm-values-checker/cmd.commit={{.Commit}}
-      - -X github.com/chrishham/helm-values-checker/cmd.date={{.Date}}
+      - -X github.com/xamichess/helm-values-checker/cmd.version={{.Version}}
+      - -X github.com/xamichess/helm-values-checker/cmd.commit={{.Commit}}
+      - -X github.com/xamichess/helm-values-checker/cmd.date={{.Date}}
 
 archives:
   - format: tar.gz

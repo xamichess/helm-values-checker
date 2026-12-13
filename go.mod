@@ -1,4 +1,4 @@
-module github.com/chrishham/helm-values-checker
+module github.com/xamichess/helm-values-checker
 
 go 1.25.7
 

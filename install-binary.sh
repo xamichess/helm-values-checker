@@ -2,7 +2,7 @@
 set -euo pipefail
 
 PROJECT_NAME="helm-values-checker"
-GITHUB_REPO="chrishham/helm-values-checker"
+GITHUB_REPO="xamichess/helm-values-checker"
 PLUGIN_DIR="$(cd "$(dirname "$0")" && pwd)"
 
 # Skip download if binary exists and HELM_PLUGIN_NAME is not set (local dev).

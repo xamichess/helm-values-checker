@@ -5,7 +5,7 @@ import (
 	"io"
 	"regexp"
 
-	"github.com/chrishham/helm-values-checker/internal/model"
+	"github.com/xamichess/helm-values-checker/internal/model"
 	"github.com/fatih/color"
 )
 

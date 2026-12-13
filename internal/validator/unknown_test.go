@@ -3,7 +3,7 @@ package validator
 import (
 	"testing"
 
-	"github.com/chrishham/helm-values-checker/internal/model"
+	"github.com/xamichess/helm-values-checker/internal/model"
 	"gopkg.in/yaml.v3"
 )
 

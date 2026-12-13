@@ -11,13 +11,13 @@ Helm's built-in validation only works if the chart ships a `values.schema.json` 
 ### As a Helm plugin
 
 ```bash
-helm plugin install --verify=false https://github.com/chrishham/helm-values-checker
+helm plugin install --verify=false https://github.com/xamichess/helm-values-checker
 ```
 
 ### From source
 
 ```bash
-git clone https://github.com/chrishham/helm-values-checker.git
+git clone https://github.com/xamichess/helm-values-checker.git
 cd helm-values-checker
 make build
 ```

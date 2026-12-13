@@ -3,7 +3,7 @@ name: "values-checker"
 version: "0.5.1"
 type: cli/v1
 runtime: subprocess
-sourceURL: "https://github.com/chrishham/helm-values-checker"
+sourceURL: "https://github.com/xamichess/helm-values-checker"
 config:
   usage: "values-checker validate -f <values-file> [--chart <chart-ref>] [flags]"
   shortHelp: "Validate Helm values files against chart defaults and schema"

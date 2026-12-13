@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/chrishham/helm-values-checker/internal/model"
+	"github.com/xamichess/helm-values-checker/internal/model"
 )
 
 func TestPrintText_NoIssues(t *testing.T) {

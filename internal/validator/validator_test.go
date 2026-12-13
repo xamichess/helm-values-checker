@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/chrishham/helm-values-checker/internal/chart"
+	"github.com/xamichess/helm-values-checker/internal/chart"
 )
 
 func testdataDir() string {

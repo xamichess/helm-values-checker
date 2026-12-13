@@ -4,7 +4,7 @@ import (
 	"errors"
 	"os"
 
-	"github.com/chrishham/helm-values-checker/cmd"
+	"github.com/xamichess/helm-values-checker/cmd"
 )
 
 func main() {
