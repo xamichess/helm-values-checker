@@ -21,6 +21,7 @@ Helm plugin (Go) που ελέγχει values files απέναντι στα defa
 - Το plugin update κατεβάζει binary εκτός αν είναι local dev build.
 - Το security review document δεν μένει στο repo.
 - Εγκατάσταση ως Helm plugin με `--verify=false` (τεκμήριο: README).
+- Ο λογαριασμός GitHub είναι xamichess (chrishham διαγράφηκε 2026-12-04)· δεν κόβεται νέο release για τη μετονομασία, τα υπάρχοντα releases v0.1.0–v0.5.1 στο xamichess εξυπηρετούν το install.
 
 ## Εκκρεμότητες χρήστη
 
@@ -28,12 +29,12 @@ Helm plugin (Go) που ελέγχει values files απέναντι στα defa
 
 ## Εκκρεμότητες Claude
 
-—
+- [x] 2026-12-13 (branch drop-chrishham) Αντικατάσταση αναφορών στον διαγραμμένο λογαριασμό chrishham με xamichess (module path, imports, ldflags, install-binary.sh, README, plugin.yaml) — αποτρέπει squatting των release binaries. Spec: docs/specs/drop-chrishham.md
 - [x] (εκτίμηση) Έλεγχος ότι υπάρχουν tests για τις πρόσφατες διορθώσεις false-positive (subchart/sequence keys). (2026-10-24, commit 451548b: `typematch_test.go`, `unknown_test.go`)
 
 ## Ιδέες / μελλοντικά
 
-—
+- (Low) Το CI δεν ελέγχει gofmt· 5 αρχεία (cmd/validate.go, internal/model/result.go, internal/output/formatter.go, formatter_test.go, internal/validator/schema_test.go) δεν είναι gofmt-clean. Προσθήκη gofmt check στο ci.yml + format.
 
 ## Ιστορικό
 
@@ -42,3 +43,4 @@ Helm plugin (Go) που ελέγχει values files απέναντι στα defa
 - 2026-10-24: ROADMAP δημιουργήθηκε από ανασκόπηση repo/memory
 - 2026-10-24: tidy — ticked έλεγχο tests false-positive (υπάρχουν από 451548b)· δεν βρέθηκε νέα deferred δουλειά σε docs/README/source
 - 2026-10-24: αφαιρέθηκε το placeholder todo «δεν βρέθηκαν TODO/FIXME» (δεν ήταν εργασία)
+- 2026-12-13: drop-chrishham (fast path) — chrishham → xamichess σε 18 αρχεία· first demo ~15 min (install-binary.sh κατέβασε και επαλήθευσε το v0.5.1 από xamichess), Sonnet 1 round (clean)
